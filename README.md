@@ -11,7 +11,7 @@ This is an end to end LLM project based on Google Palm and Langchain. We are bui
 - Their human staff will use this file to assist their course learners.
 - We will build an LLM based question and answer system that can reduce the workload of their human staff.
 - Students should be able to use this system to ask questions directly and get answers within seconds
-
+![](codebasics_q_and_a.png)
 ## You will learn following,
   - Langchain + Google Palm: LLM based Q&A
   - Streamlit: UI
